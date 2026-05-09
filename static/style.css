@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main{
+    flex-grow: 1;
+}
+
+header{
+    
+    background-color: rgb(135, 205, 245);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+h1{
+    text-align: center;
+}
+
+img{
+    width: 5vh;
+    height: 5vh;    
+}
+
+footer{
+    background-color: rgb(88, 141, 240);
+    text-align: center;
+}
